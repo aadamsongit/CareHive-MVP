@@ -11,7 +11,7 @@ function ServicesList() {
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, delay: 0.3 }}
-          className="md:w-1/2 bg-black/70 backdrop-blur-md rounded-xl p-6 md:p-8"
+          className="md:w-1/2 bg-black/50 backdrop-blur-md rounded-xl p-6 md:p-8"
         >
           <h2 className="text-3xl font-bold">Reliable Maids</h2>
           <p className="text-white/90">
@@ -26,7 +26,7 @@ function ServicesList() {
           initial={{ opacity: 0, x: 50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="md:w-1/2 bg-black/70 backdrop-blur-md rounded-xl p-6 md:p-8"
+          className="md:w-1/2 bg-black/50 backdrop-blur-md rounded-xl p-6 md:p-8"
         >
           <h2 className="text-3xl font-bold">Compassionate Caregivers</h2>
           <p className="text-white/90">
@@ -44,7 +44,7 @@ function ServicesList() {
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, delay: 0.5 }}
-          className="md:w-1/2 bg-black/70 backdrop-blur-md rounded-xl p-6 md:p-8"
+          className="md:w-1/2 bg-black/50 backdrop-blur-md rounded-xl p-6 md:p-8"
         >
           <h2 className="text-3xl font-bold">Quality & Performance</h2>
           <p className="text-white/90">
@@ -57,7 +57,7 @@ function ServicesList() {
           initial={{ opacity: 0, x: 50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="md:w-1/2 bg-black/70 backdrop-blur-md rounded-xl p-6 md:p-8"
+          className="md:w-1/2 bg-black/50 backdrop-blur-md rounded-xl p-6 md:p-8"
         >
           <h2 className="text-3xl font-bold">Secure Worker Benefits</h2>
           <p className="text-white/90">
