@@ -1,3 +1,12 @@
+# CareHive
+
+Frontend rebuild for a pre-seed home-care startup, built as the sole engineer.
+
+- **Performance:** a video hero pipeline (FFmpeg, AWS S3, CloudFront) cut media size ~50% and took Lighthouse from 70/83/96/91 to **99/100/100/100**.
+- **Stack:** React, Next.js, TypeScript, Framer Motion, Swiper.js, Tailwind CSS.
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
